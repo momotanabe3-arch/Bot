@@ -18,10 +18,10 @@ const defaultSecret =
 
 export function getConfig() {
   return {
-    nextAuthSecret: process.env.NEXTAUTH_SECRET || defaultSecret,
+    nextAuthSecret: process.env.NEXTAUTH_SECRET || process.env.SESSION_SECRET || defaultSecret,
     discordClientId: process.env.DISCORD_CLIENT_ID || sharedSettings?.Client?.botId || "",
     discordClientSecret: process.env.DISCORD_CLIENT_SECRET || sharedSettings?.Client?.botSecret || "",
-    discordBotToken: process.env.DISCORD_BOT_TOKEN || sharedSettings?.Client?.Token || "",
+    discordBotToken: process.env.DISCORD_BOT_TOKEN || process.env.DISCORD_TOKEN || sharedSettings?.Client?.Token || "",
     mongoUri: process.env.MONGODB_URI || sharedSettings?.Database?.Uri || "",
     botApiBaseUrl: process.env.BOT_API_BASE_URL || "http://localhost:3001"
   };
