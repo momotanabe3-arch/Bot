@@ -6,7 +6,7 @@ export default function LandingOverlay({ guilds, onSelectGuild }) {
   return (
     <div className="modal-overlay server-picker-overlay">
       <div className="modal-card server-picker-card glass-panel pop-in">
-        <h2>Welcome to Zenith</h2>
+        <h2>Welcome to Pogy</h2>
         <p className="modal-subtitle">Select a server where Pogy Bot is already present.</p>
         
         {availableGuilds.length > 0 ? (

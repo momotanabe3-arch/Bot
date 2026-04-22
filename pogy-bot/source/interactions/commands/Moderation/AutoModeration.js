@@ -178,7 +178,7 @@ module.exports = class AutoModerationCommand extends Command {
 
         const config = await getGuildAutomodConfig(this.client, message.guild.id);
         return this.respond(message, "Automod Status", [
-            "These settings are shared between the bot commands and the Zenith dashboard.",
+            "These settings are shared between the bot commands and the Pogy dashboard.",
             ...this.describe(config),
         ]);
     }
@@ -211,7 +211,7 @@ module.exports = class AutoModerationCommand extends Command {
 
         const config = await getGuildAutomodConfig(this.client, interaction.guild.id);
         return this.respond(interaction, "Automod Status", [
-            "These settings are shared between the bot commands and the Zenith dashboard.",
+            "These settings are shared between the bot commands and the Pogy dashboard.",
             ...this.describe(config),
         ]);
     }

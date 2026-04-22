@@ -18,4 +18,4 @@ function run(label, args, cwd) {
   });
 }
 
-await run("Zenith UI build", ["run", "build:client"], dashboardDir);
+await run("Pogy UI build", ["run", "build:client"], dashboardDir);

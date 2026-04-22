@@ -143,7 +143,7 @@ function startStatusServer(manager) {
               syncNativeRules(
                 liveGuild,
                 context.guild.automod,
-                "Zenith Dashboard"
+                "Pogy Dashboard"
               ).catch(() => {});
             }
           }

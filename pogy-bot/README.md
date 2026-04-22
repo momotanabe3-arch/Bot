@@ -9,7 +9,7 @@ Pogy Bot is a full Discord bot platform with a live web dashboard, moderation to
 ## Highlights
 
 - Discord bot with moderation, utility, music, fun, and management systems
-- Zenith dashboard for guild configuration and live status views
+- Pogy dashboard for guild configuration and live status views
 - Shared config between bot commands and dashboard controls
 - AutoMod, Anti-Nuke, logs, command center, docs, and music monitoring
 - MongoDB-backed data storage
@@ -29,7 +29,7 @@ Pogy Bot is a full Discord bot platform with a live web dashboard, moderation to
 
 - `index.js` boots the main bot launcher
 - `source/` contains the Discord bot code, commands, listeners, and shared settings
-- `dashboard/` contains the Zenith dashboard client and server
+- `dashboard/` contains the Pogy dashboard client and server
 - `scripts/run-services.js` starts bot and dashboard together
 - `attach/` contains dashboard showcase screenshots for GitHub
 
@@ -127,7 +127,7 @@ The project uses two running services:
    This logs in to Discord, runs commands, listeners, AutoMod, Anti-Nuke, music, and exposes the bot status/config API on port `3001`.
 
 2. The dashboard process
-   This serves the Zenith web UI on port `3000`, handles Discord login, and reads/writes guild configuration.
+   This serves the Pogy web UI on port `3000`, handles Discord login, and reads/writes guild configuration.
 
 For a production deployment, the dashboard needs to be able to reach the bot API through `BOT_API_BASE_URL` / `DASHBOARD_BOT_STATUS_URL`.
 

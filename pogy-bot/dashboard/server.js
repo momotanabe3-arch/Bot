@@ -351,7 +351,7 @@ const server = createServer(async (req, res) => {
 
 server.on("error", (error) => {
   if (error.code === "EADDRINUSE") {
-    console.error(`[dashboard] Port ${port} is already in use, so Zenith cannot start.`);
+    console.error(`[dashboard] Port ${port} is already in use, so Pogy cannot start.`);
     console.error(`[dashboard] Find it: Get-NetTCPConnection -LocalPort ${port} | Select-Object OwningProcess`);
     console.error("[dashboard] Stop it: Stop-Process -Id <PID> -Force");
   } else {
@@ -362,7 +362,7 @@ server.on("error", (error) => {
 });
 
 server.listen(port, () => {
-  console.log(`[dashboard] Zenith UI + API listening on ${publicUrl}`);
+  console.log(`[dashboard] Pogy UI + API listening on ${publicUrl}`);
 });
 
 function shutdown() {

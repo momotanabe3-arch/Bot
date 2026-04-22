@@ -11,8 +11,8 @@ import Protection from '../components/Protection';
 import Music from '../components/Music';
 import { apiGet, apiPreload } from '../lib/api';
 
-const guildCacheKey = 'zenith_dashboard_guilds';
-const userCacheKey = 'zenith_dashboard_user';
+const guildCacheKey = 'pogy_dashboard_guilds';
+const userCacheKey = 'pogy_dashboard_user';
 
 function readCachedGuilds() {
   try {
@@ -58,7 +58,7 @@ function LoadingScreen() {
         <span>Z</span>
       </div>
       <div className="loading-copy">
-        <p className="topbar-eyebrow">Zenith Control Surface</p>
+        <p className="topbar-eyebrow">Pogy Control Surface</p>
         <h1>Syncing your command deck</h1>
         <p>Checking bot servers, session access, and dashboard routes.</p>
       </div>
@@ -176,7 +176,7 @@ export default function Dashboard() {
             </button>
             <div className="topbar-title-wrap">
               <p className="topbar-eyebrow">PogyClient Control Surface</p>
-              <h1 style={{ margin: 0 }}>{pageTitleMap[activePage] || 'Zenith Dashboard'}</h1>
+              <h1 style={{ margin: 0 }}>{pageTitleMap[activePage] || 'Pogy Dashboard'}</h1>
             </div>
           </div>
           <div className="topbar-actions">

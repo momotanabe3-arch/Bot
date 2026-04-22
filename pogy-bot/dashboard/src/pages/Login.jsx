@@ -29,7 +29,7 @@ export default function Login() {
             Z
           </span>
         </div>
-        <h2 className="brand-text-glow" style={{ margin: 0, paddingBottom: '5px' }}>ZENITH</h2>
+        <h2 className="brand-text-glow" style={{ margin: 0, paddingBottom: '5px' }}>POGY</h2>
         <p>PogyClient Guild Management & Automation</p>
         
         <a href="/api/discord-login?callbackUrl=/" className="btn-discord" style={{ textDecoration: 'none' }}>

@@ -59,7 +59,7 @@ export default function Music({ selectedGuild }) {
           setMusic(nextMusic);
         }
       } catch (error) {
-        console.error('[Zenith Music]', error);
+        console.error('[Pogy Music]', error);
         if (initial && !cancelled) {
           setMusic(null);
         }
@@ -128,7 +128,7 @@ export default function Music({ selectedGuild }) {
           <p className="subtitle">
             {track
               ? `${track.author || 'Unknown Artist'}${track.requester?.username ? ` • requested by ${track.requester.username}` : ''}`
-              : 'When a track starts on the bot, Zenith will show the banner art, status, queue state, and playback timeline here.'}
+              : 'When a track starts on the bot, Pogy will show the banner art, status, queue state, and playback timeline here.'}
           </p>
 
           <div className="music-meta-row">

@@ -30,7 +30,7 @@ export default function Sidebar({ user, selectedGuild, onSelectGuild, activePage
       <div className="sidebar-header dashboard-sidebar-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
         <div className="sidebar-brand-block">
           <p className="sidebar-kicker">PogyClient Platform</p>
-          <h2 className="brand-text-glow">ZENITH</h2>
+          <h2 className="brand-text-glow">POGY</h2>
         </div>
         <button 
           className="btn-icon mobile-only" 

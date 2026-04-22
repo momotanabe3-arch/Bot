@@ -51,9 +51,9 @@ export default function Docs({ onOpenSection }) {
     <div className="docs-container animate-fade-in">
       <div className="command-hero glass-panel docs-hero">
         <div>
-          <p className="command-eyebrow">Zenith Operator Guide</p>
+          <p className="command-eyebrow">Pogy Operator Guide</p>
           <h2 className="glow-text">Documentation & Help</h2>
-          <p className="subtitle">Shortcuts to the parts of Zenith you actually use, plus quick explanations for what each area controls.</p>
+          <p className="subtitle">Shortcuts to the parts of Pogy you actually use, plus quick explanations for what each area controls.</p>
         </div>
         <div className="docs-quick-actions">
           {quickActions.map((action) => (

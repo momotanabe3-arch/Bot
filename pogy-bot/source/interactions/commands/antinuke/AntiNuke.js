@@ -95,7 +95,7 @@ module.exports = class AntiNuke extends Command {
     return respond(target, title, [
       ...lines,
       "",
-      "This profile is shared with the Zenith dashboard.",
+      "This profile is shared with the Pogy dashboard.",
       ...summaryLines(saved),
     ], false);
   }
@@ -106,7 +106,7 @@ module.exports = class AntiNuke extends Command {
       return respond(target, "Antinuke Punishment", [
         `Current punishment: **${config.punishment}**`,
         `Available modes: **${PUNISHMENTS.join(", ")}**`,
-        "This setting is shared with the Zenith dashboard.",
+        "This setting is shared with the Pogy dashboard.",
       ], false);
     }
 
@@ -127,7 +127,7 @@ module.exports = class AntiNuke extends Command {
       return respond(target, "Antinuke Logs", [
         `Current log channel: **${config.logchannelid ? `<#${config.logchannelid}>` : "Not set"}**`,
         "Provide a text channel or use `off` to disable logging.",
-        "This setting is shared with the Zenith dashboard.",
+        "This setting is shared with the Pogy dashboard.",
       ], false);
     }
 
@@ -160,7 +160,7 @@ module.exports = class AntiNuke extends Command {
         `Antinuke: **${config.enabled ? "Enabled" : "Disabled"}**`,
         `Log channel: **${config.logchannelid ? `<#${config.logchannelid}>` : "Not set"}**`,
         `Vanity URL present: **${target.guild.vanityURLCode ? "Yes" : "No"}**`,
-        "This setting is shared with the Zenith dashboard.",
+        "This setting is shared with the Pogy dashboard.",
       ], false);
     }
 
@@ -203,7 +203,7 @@ module.exports = class AntiNuke extends Command {
     }
 
     return respond(target, "Antinuke Status", [
-      "These settings are shared between the bot commands and the Zenith dashboard.",
+      "These settings are shared between the bot commands and the Pogy dashboard.",
       ...summaryLines(config),
     ], false);
   }
